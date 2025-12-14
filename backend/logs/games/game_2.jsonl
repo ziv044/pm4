@@ -1,0 +1,2 @@
+{"type": "session_start", "timestamp": "2025-12-14T03:02:29.612000", "session_id": "31d5d6a9-b14c-439d-9838-64ea41ffc97d", "game_number": 2}
+{"type": "game_start", "timestamp": "2025-12-14T03:02:29.612610", "session_id": "31d5d6a9-b14c-439d-9838-64ea41ffc97d", "game_day": 1, "data": {"player_name": "cc", "scenario": "october_7"}}

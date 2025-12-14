@@ -1,0 +1,37 @@
+{
+  "name": "pm4-cli",
+  "version": "0.1.0",
+  "description": "PM4 - Israel Prime Minister Simulator CLI",
+  "type": "module",
+  "bin": {
+    "pm4": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/cli.tsx",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ink": "^5.0.1",
+    "ink-spinner": "^5.0.0",
+    "ink-text-input": "^6.0.0",
+    "ink-select-input": "^6.0.0",
+    "ink-big-text": "^2.0.0",
+    "react": "^18.3.1",
+    "axios": "^1.7.2",
+    "chalk": "^5.3.0",
+    "meow": "^13.2.0",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/react": "^18.3.3",
+    "typescript": "^5.4.5",
+    "tsx": "^4.15.4",
+    "@typescript-eslint/eslint-plugin": "^7.13.0",
+    "@typescript-eslint/parser": "^7.13.0",
+    "eslint": "^8.57.0"
+  }
+}
